@@ -1,0 +1,9 @@
+# Example URL list for batch processing
+# Lines starting with # are ignored
+# One URL per line
+
+# Literotica examples (replace with actual URLs)
+# https://www.literotica.com/s/example-story
+
+# Pixiv examples (replace with actual URLs)
+# https://www.pixiv.net/novel/show.php?id=12345
